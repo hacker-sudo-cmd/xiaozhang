@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F7">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="本期到手可支配收入（元）" android:textColor="#8E8E93" android:textSize="12sp" />
+        <EditText android:id="@+id/etIncome" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="numberDecimal" android:hint="例如 5000" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="发薪日（每月几号）" android:textColor="#8E8E93" android:textSize="12sp" />
+        <EditText android:id="@+id/etPayday" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="number" android:hint="例如 10" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="储蓄目标（元，可留空）" android:textColor="#8E8E93" android:textSize="12sp" />
+        <EditText android:id="@+id/etSaving" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="numberDecimal" android:hint="例如 1000" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="固定支出（每行一条，格式：名称 金额）" android:textColor="#8E8E93" android:textSize="12sp" />
+        <EditText android:id="@+id/etFixed" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minLines="4" android:gravity="top" android:inputType="textMultiLine"
+            android:hint="房租 3000&#10;水电 200" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="这些钱在周期开始时先扣掉，不参与每天摊平"
+            android:textColor="#8E8E93" android:textSize="11sp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="我现在存了多少钱（元）"
+            android:textColor="#8E8E93" android:textSize="12sp" />
+        <EditText android:id="@+id/etSaved" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="numberDecimal" android:hint="例如 1200" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:text="填你真实的存款数，保存后直接覆盖首页「已存」"
+            android:textColor="#8E8E93" android:textSize="11sp" />
+
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="保存" />
+
+        <Button android:id="@+id/btnClear" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:text="清空所有记录" />
+
+    </LinearLayout>
+</ScrollView>
